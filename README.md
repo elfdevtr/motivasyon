@@ -1,0 +1,2 @@
+# motivasyon
+Privacy Policy
